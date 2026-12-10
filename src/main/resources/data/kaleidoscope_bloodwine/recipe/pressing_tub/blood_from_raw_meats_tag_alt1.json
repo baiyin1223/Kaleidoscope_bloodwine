@@ -12,6 +12,6 @@
     "fluid": "kaleidoscope_bloodwine:blood",
     "fluid_amount": 50,
     "ingredient": {
-        "tag": "forge:raw_meats"
+        "tag": "c:raw_meats"
     }
 }
