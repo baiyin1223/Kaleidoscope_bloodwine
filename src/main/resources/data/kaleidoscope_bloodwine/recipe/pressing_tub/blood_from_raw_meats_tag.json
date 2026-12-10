@@ -11,7 +11,7 @@
     "ingredient": {
         "type": "neoforge:difference",
         "base": {
-            "tag": "forge:raw_meats"
+            "tag": "c:raw_meats"
         },
         "subtracted": {
             "tag": "vampirism:heart"
